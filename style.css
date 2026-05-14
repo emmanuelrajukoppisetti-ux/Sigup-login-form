@@ -1,0 +1,46 @@
+* {
+   font-family: sans-serif;
+   margin: 0%;
+}
+.myform {
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    margin-left: 30%;
+    box-shadow: 2px 3px 5px grey;
+    padding: 20px;
+    margin-top: 15px;
+}
+#last {
+    text-align: center;
+}
+
+#last a {
+      color: #4e342e;
+}
+
+.myform h1 {
+    text-align: center;
+    color: #4e342e;
+    text-decoration: underline;
+}
+ 
+.myform input {
+    padding: 7px;
+    margin-bottom: 10px;
+    border: 0.6px solid grey;
+}
+
+.myform button {
+    padding: 9px;
+    margin-bottom: 7px;
+    background-color: #d84315;
+    color: white;
+    border: none;
+    font-size: 16px;
+}
+
+.myform label {
+    color: #d84315;
+    font-weight: bold;
+}
